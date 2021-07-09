@@ -5,17 +5,20 @@
 
 ## Folder Structure
 <pre>
-📦src
- ┣ 📂app
- ┃ ┣ 📂config
- ┃ ┣ 📂helpers
- ┃ ┣ 📂http
- ┃ ┃ ┣ 📂controllers
- ┃ ┃ ┗ 📂middlewares
- ┣ 📂public
- ┣ 📂routes
- ┣ 📂validations
- ┗ 📜server.js
+
+📦server
+┣ 📂src
+┃ ┣ 📂app
+┃ ┃ ┣ 📂config
+┃ ┃ ┣ 📂helpers
+┃ ┃ ┣ 📂http
+┃ ┃ ┃ ┣ 📂controllers
+┃ ┃ ┃ ┗ 📂middlewares
+┃ ┣ 📂public
+┃ ┣ 📂routes
+┃ ┗ 📂validations
+┃
+┗ 📜server.js
 </pre>
 
 
