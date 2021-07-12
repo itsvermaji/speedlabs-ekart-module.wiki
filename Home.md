@@ -39,7 +39,7 @@ We used following technologies and frameworks for the development of this module
 
 1. Clone the repo
    ```sh
-   git clone https://github.com/itsvermaji/speedlabs-ekart-module.git
+   git clone https://github.com/himanigulati01/speedLabs.git
    ```
 2. Go to client directory
    ```sh
